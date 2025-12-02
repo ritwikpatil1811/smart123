@@ -1,0 +1,50 @@
+{
+  "node": {
+    "401f4d163a059275b1d3832183bd50bf00a0d3fbff": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "runAutomatedAdjustments",
+          "filename": "src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "runAutomatedAdjustments",
+      "filename": "src/app/actions.ts"
+    },
+    "40181261a6ffbf8de8023981de85c31c2489fc6da8": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "detectOccupancy",
+          "filename": "src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "detectOccupancy",
+      "filename": "src/app/actions.ts"
+    },
+    "706f2d8e42089148d9fe186c61eef0b0ea40930cf9": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "sendNotificationEmail",
+          "filename": "src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "sendNotificationEmail",
+      "filename": "src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}
